@@ -1,5 +1,7 @@
 # Multi-Domain DSP Project: A to Z Guide
 
+This is the original notebook assignment guide. For the browser app and its setup instructions, see the [DSP Lab README](README.md).
+
 Team size: 6 students. Level: medium. Tools: Python, NumPy, SciPy, Matplotlib, OpenCV.
 Domains: mathematical signals, real audio, digital images.
 
