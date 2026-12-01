@@ -152,7 +152,7 @@ def make_app():
         [
             (r"/", IndexHandler),
             (r"/api/(audio|image|signals)", ExperimentHandler),
-            (r"/assets/(app\.css|app\.js|charts\.js|media\.js)", StaticFileHandler, {"path": str(WEB)}),
+            (r"/assets/(app\.css|[a-z]+\.js)", StaticFileHandler, {"path": str(WEB)}),
         ],
         xsrf_cookies=True,
         xsrf_cookie_kwargs={"samesite": "Strict"},

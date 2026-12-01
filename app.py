@@ -1,4 +1,4 @@
-"""Start the local DSP Lab browser application."""
+"""Start the local browser app for the three experiment sections."""
 
 import argparse
 import asyncio
@@ -8,7 +8,7 @@ from dsp_lab.web import MAX_UPLOAD_BYTES, make_app
 
 async def serve(port):
     server = make_app().listen(port, address="127.0.0.1", max_body_size=MAX_UPLOAD_BYTES)
-    print(f"DSP Lab is available at http://127.0.0.1:{port}", flush=True)
+    print(f"Open the experiments at http://127.0.0.1:{port}", flush=True)
     try:
         await asyncio.Event().wait()
     finally:
@@ -26,7 +26,7 @@ def main():
     except KeyboardInterrupt:
         pass
     except OSError as error:
-        parser.exit(1, f"Could not start DSP Lab on port {args.port}. {error}\n")
+        parser.exit(1, f"Could not start the app on port {args.port}. {error}\n")
 
 
 if __name__ == "__main__":
